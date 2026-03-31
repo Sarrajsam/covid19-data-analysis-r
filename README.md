@@ -1,4 +1,3 @@
-# covid19-data-analysis-r
 # 📊 COVID-19 Data Analysis using R
 
 ## 🎓 Project Overview
